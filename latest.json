@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "released": "2026-12-04",
+  "download": "https://github.com/onvoxtech/onvoxone-updates/releases/latest",
+  "notes": "## OnVOX One 1.0.0 – First release\n\n**OnVOX One** is professional radio automation (playout) software for Windows, made for FM, community and internet radio stations, by **OnVOX Technologies**.\n\n### Highlights\n- FM channel plus a separate digital/internet stream (simulcast, or its own schedule)\n- Clocks and automatic music scheduling with rules (song rest time, artist separation)\n- Ads: campaigns, ad breaks, telecast certificates and fillers\n- Weekly banks, extras, sweepers and jingle pads\n- Song library with categories, tags, cue points and loudness balancing\n- RJ web panel and OnVOX Scheduler for other office PCs\n- Hourly recorder (logger) and built-in internet streaming\n- Telegram alerts for dead air and stream problems\n- Live mic with voice effects, volume control and colour themes"
+}
